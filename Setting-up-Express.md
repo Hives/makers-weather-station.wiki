@@ -1,10 +1,10 @@
-Create folder
-Git clone
-CD into directory
+Create folder  
+Git clone  
+CD into directory  
 
-Run these commands:
-$ npm install express-generator -g //installs the generator
-$ express --view=ejs -f 
+Run these commands:  
+$ npm install express-generator -g //installs the generator  
+$ express --view=ejs -f   
 
 //Command creates the following folders/files:
 
