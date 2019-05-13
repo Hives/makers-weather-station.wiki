@@ -1,1 +1,1 @@
-![kjhkjhkj](https://github.com/Hives/makers-weather-station/blob/master/images/sprint1-mvp.jpg?raw=true)
+![MVP planning](https://github.com/Hives/makers-weather-station/blob/master/images/sprint1-mvp.jpg?raw=true)
