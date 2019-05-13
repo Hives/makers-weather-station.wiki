@@ -8,21 +8,21 @@ $ express --view=ejs -f
 
 //Command creates the following folders/files:
 
-create : public/
-   create : public/javascripts/
-   create : public/images/
-   create : public/stylesheets/
-   create : public/stylesheets/style.css
-   create : routes/
-   create : routes/index.js
-   create : routes/users.js
-   create : views/
-   create : views/error.ejs
-   create : views/index.ejs
-   create : app.js
-   create : package.json
-   create : bin/
-   create : bin/www
+create : public/  
+   create : public/javascripts/  
+   create : public/images/  
+   create : public/stylesheets/  
+   create : public/stylesheets/style.css  
+   create : routes/  
+   create : routes/index.js  
+   create : routes/users.js  
+   create : views/  
+   create : views/error.ejs  
+   create : views/index.ejs  
+   create : app.js  
+   create : package.json  
+   create : bin/  
+   create : bin/www  
 
 $ npm install
 $ npm start
