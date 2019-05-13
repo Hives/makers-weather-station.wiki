@@ -24,6 +24,7 @@ create : public/
    create : bin/  
    create : bin/www  
 
-$ npm install
-$ npm start
-Visit localhost:3000
+$ npm install  
+$ npm start  
+
+Visit localhost:3000  
