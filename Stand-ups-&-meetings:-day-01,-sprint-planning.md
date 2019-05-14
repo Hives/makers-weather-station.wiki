@@ -1,2 +1,2 @@
-![Manifesto and process goals](https://github.com/Hives/makers-weather-station/blob/master/images/manifesto-process-tech.jpg?raw=true)
-![MVP planning](https://github.com/Hives/makers-weather-station/blob/master/images/sprint1-mvp.jpg?raw=true)
+![Manifesto and process goals](https://github.com/Hives/makers-weather-station/blob/master/images/day-01/manifesto-process-tech.jpg?raw=true)
+![MVP planning](https://github.com/Hives/makers-weather-station/blob/master/images/day-01/sprint1-mvp.jpg?raw=true)
