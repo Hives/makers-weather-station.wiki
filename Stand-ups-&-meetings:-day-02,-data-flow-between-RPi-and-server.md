@@ -1,1 +1,1 @@
-adasd
+![MVP planning](https://github.com/Hives/makers-weather-station/blob/master/images/day-02/data-flow-between-rpi-and-server.jpg?raw=true)
