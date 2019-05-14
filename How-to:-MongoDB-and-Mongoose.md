@@ -440,8 +440,7 @@ Person.updateOne(
 ```
 
 Full Example
-```
-
+```js
 2. Create schema
 const weatherSchema = new mongoose.Schema({
 temperature: {
