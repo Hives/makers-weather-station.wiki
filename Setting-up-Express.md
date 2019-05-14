@@ -2,10 +2,11 @@ Create folder
 Git clone  
 CD into directory  
 
-Run these commands:  
+Run these commands: 
+```script 
 $ npm install express-generator -g //installs the generator  
 $ express --view=ejs -f   
-
+```
 //Command creates the following folders/files:
 
 create : public/  
@@ -23,8 +24,8 @@ create : public/
    create : package.json  
    create : bin/  
    create : bin/www  
-
+```script
 $ npm install  
 $ npm start  
-
+```
 Visit localhost:3000  
