@@ -438,3 +438,108 @@ Person.updateOne(
   }
 );
 ```
+
+Full Example
+```
+
+2. Create schema
+const weatherSchema = new mongoose.Schema({
+temperature: {
+type: Number,
+min: -100.0,
+max: 100.0,
+required: [true, 'We need a temperature data...']
+},
+pressure: Number,
+humidity: Number
+});
+
+2.1 User Schema
+const userSchema = new mongoose.Schema({
+first_name: String,
+last_name: String,
+email: String,
+password: String,
+weather: weatherSchema
+});
+
+3. Create Mongoose model
+const Weather = mongoose.model('weather_data', weatherSchema);
+
+3.1 Create User Mongoose model
+const User = mongoose.model('User', userSchema);
+
+4. Create document
+const weather = new Weather({
+temperature: 10,
+pressure: 5,
+humidity: 10
+});
+
+4.1 Save document
+weather.save();
+
+5 Create user document
+
+const user = new User({
+first_name: 'Daenerys',
+last_name: 'Snow',
+email: 'johnSnow@winterfell.com',
+password: '1234',
+weather: weather
+});
+
+5.1 Save user document
+user.save();
+
+6. Add in bulk
+Weather.insertMany([weather2, weather3], function(err) {
+if (err) {
+console.log(err);
+} else {
+console.log('Success');
+}
+});
+
+7. READ
+
+Weather.find(function(err, result) {
+if (err) {
+console.log(error);
+} else {
+console.log(result); // print all data
+result.forEach(function(wob) {
+console.log(wob.temperature); //print out each temp
+});
+}
+mongoose.connection.close();
+});
+
+8. Update
+
+Weather.updateOne({ temperature: 10 }, { temperature: 11 }, function(err) {
+if (err) {
+console.log(err);
+} else {
+console.log('Success');
+}
+});
+
+User.updateOne({ first_name: 'John' }, { weather: weather }, function(err) {
+if (err) {
+console.log(err);
+}
+});
+
+9. Delete
+
+Weather.deleteOne({ temperature: 11 }, function(err) {
+if (err) {
+console.log(err);
+} else {
+console.log('Delete success');
+}
+});
+
+10. Delete many
+```
