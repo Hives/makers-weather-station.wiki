@@ -29,13 +29,15 @@ sudo apt-get install python3
 import bme280 # Import library of methods for sensor
 import smbus2 # Import library to read RPi system bus
 
-port = 1 # system bus port 1 where RPi is connected
+port = 1 # system bus port 1 where sensor is connected
 address = 0x77 # BME280 address, default on production, could be different
 bus = smbus2.SMBus(port) # var for connection to port
 
-bme280.load_calibration_params(bus, address) # load current calibration settings on bme280 before sampling
+# load current calibration settings on bme280 before sampling
+bme280.load_calibration_params(bus, address) 
 
-sensor_data = bme280.sample(bus, adress) # bme280 library method to take a sample and store into variable as dictionary
+# bme280 library method to take a sample and store into variable as dictionary
+sensor_data = bme280.sample(bus, adress)
 
 # access that dictionary for the sample data
 ambient_temperature = sensor_data.temperature
